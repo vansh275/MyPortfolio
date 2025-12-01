@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Developer Portfolio - Projects Showcase</title>
+
+        <!-- Tailwind CDN -->
+        <script src="https://cdn.tailwindcss.com"></script>
+
+        <!-- Custom Styles -->
+        <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bg-gray-900 text-gray-100 min-h-screen">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-gray-900/95 backdrop-blur-sm shadow-xl border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-400">Vansh Rajput / Developer</h1>
+            <nav>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- About Section -->
+        <section id="about" class="pt-20 pb-16 border-b border-gray-800">
+            <div class="lg:flex lg:items-center">
+                <div class="lg:w-3/5">
+                    <h2 class="hero-title">Hi, I'm <span class="text-indigo-400">Vansh Rajput .</span></h2>
+                    <p class="hero-text">
+                    <ul class="list-disc text-gray-400 ml-6 space-y-2">
+                        <li>Full-stack developer skilled in MERN, Next.js, Prisma, and PostgreSQL.</li>
+                        <li>Built real-time and AI-driven projects like a collaborative whiteboard and AI coding tutor.
+                        </li>
+                        <li>Competitive programmer — Top 6% on LeetCode.</li>
+                    </ul>
+                    </p>
+                    <br>
+
+
+
+                    <a href="#projects" class="btn-primary">Explore My Work →</a>
+                </div>
+
+                <div class="lg:w-2/5 mt-10 lg:mt-0 flex justify-center">
+                    <img src="mine2.jpg" class="profile-photo">
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="pt-20 pb-20">
+            <h2 class="section-title">Featured Projects</h2>
+
+            <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10">
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="pt-16 pb-20 border-t border-gray-800">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="max-w-2xl mx-auto text-center">
+                <p class="text-lg text-gray-400 mb-8">
+                    I'm currently open to new opportunities and collaborations.
+                </p>
+                <div class="contact-buttons">
+                    <a href="mailto:vanshraj7.working@gmail.com" class="contact-email">Email Me</a>
+                    <a href="https://www.linkedin.com/in/devvanshrajput/" class="contact-linkedin" target="_blank">View
+                        LinkedIn</a>
+                </div>
+                <p class="text-gray-400 mt-4">+91 8178888508</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 mt-12">
+        <div class="footer">Vansh Rajput -> a growth-driven developer passionate about building and improving every day.
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
